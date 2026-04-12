@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>산업공학과 개요</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', 'Malgun Gothic', sans-serif;
+      background: #f0f4f8;
+      color: #2d3748;
+      line-height: 1.7;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1a365d, #2b6cb0);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 12px;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.85;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    .section {
+      background: white;
+      border-radius: 12px;
+      padding: 32px;
+      margin-bottom: 28px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    }
+
+    .section h2 {
+      font-size: 1.5rem;
+      color: #2b6cb0;
+      border-left: 5px solid #2b6cb0;
+      padding-left: 14px;
+      margin-bottom: 18px;
+    }
+
+    .section p {
+      font-size: 1rem;
+      color: #4a5568;
+      margin-bottom: 10px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 18px;
+      margin-top: 16px;
+    }
+
+    .card {
+      background: #ebf8ff;
+      border: 1px solid #bee3f8;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .card .icon {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .card h3 {
+      font-size: 1rem;
+      color: #2c5282;
+      margin-bottom: 6px;
+    }
+
+    .card p {
+      font-size: 0.88rem;
+      color: #4a5568;
+    }
+
+    .subject-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .tag {
+      background: #ebf8ff;
+      color: #2b6cb0;
+      border: 1px solid #90cdf4;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.9rem;
+    }
+
+    .career-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .career-item {
+      background: #f7fafc;
+      border-radius: 8px;
+      padding: 16px;
+      border-left: 4px solid #2b6cb0;
+    }
+
+    .career-item h4 {
+      font-size: 0.95rem;
+      color: #2c5282;
+      margin-bottom: 4px;
+    }
+
+    .career-item p {
+      font-size: 0.85rem;
+      color: #718096;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #718096;
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>산업공학과</h1>
+  <p>Industrial & Systems Engineering — 사람, 시스템, 기술을 연결하는 학문</p>
+</header>
+
+<div class="container">
+
+  <div class="section">
+    <h2>학과 소개</h2>
+    <p>
+      산업공학(Industrial Engineering)은 사람·기계·재료·정보·에너지로 이루어진 복잡한 시스템을 설계하고 최적화하는 공학 분야입니다.
+      단순한 기계 설계를 넘어, <strong>효율성·생산성·품질·안전</strong>을 동시에 높이는 방법을 연구합니다.
+    </p>
+    <p>
+      제조업에서 출발했지만 현재는 금융, 물류, 병원, IT 서비스 등 거의 모든 산업 영역에서 핵심적인 역할을 담당하고 있습니다.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2>핵심 연구 분야</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">📊</div>
+        <h3>경영과학 / OR</h3>
+        <p>수리 모델링과 최적화로 의사결정 문제를 해결</p>
+      </div>
+      <div class="card">
+        <div class="icon">🏭</div>
+        <h3>생산시스템</h3>
+        <p>공정 설계, 재고 관리, 공급망 최적화</p>
+      </div>
+      <div class="card">
+        <div class="icon">📈</div>
+        <h3>품질공학</h3>
+        <p>6시그마, 통계적 공정 관리(SPC), 신뢰성 분석</p>
+      </div>
+      <div class="card">
+        <div class="icon">🤖</div>
+        <h3>데이터사이언스</h3>
+        <p>빅데이터 분석, 머신러닝, AI 기반 의사결정</p>
+      </div>
+      <div class="card">
+        <div class="icon">🧑‍💻</div>
+        <h3>인간공학</h3>
+        <p>인간 중심 시스템 설계, UX, 작업환경 최적화</p>
+      </div>
+      <div class="card">
+        <div class="icon">🚚</div>
+        <h3>물류 / SCM</h3>
+        <p>공급망 설계, 물류 네트워크, 재고 정책</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>주요 교과목</h2>
+    <div class="subject-list">
+      <span class="tag">확률 및 통계</span>
+      <span class="tag">선형대수</span>
+      <span class="tag">선형계획법</span>
+      <span class="tag">시뮬레이션</span>
+      <span class="tag">생산계획 및 통제</span>
+      <span class="tag">품질경영</span>
+      <span class="tag">공급망관리</span>
+      <span class="tag">데이터마이닝</span>
+      <span class="tag">인간공학</span>
+      <span class="tag">스마트팩토리</span>
+      <span class="tag">프로젝트 관리</span>
+      <span class="tag">경영정보시스템</span>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>졸업 후 진로</h2>
+    <div class="career-grid">
+      <div class="career-item">
+        <h4>제조·생산관리</h4>
+        <p>삼성, 현대, LG 등 대기업 생산/품질 부서</p>
+      </div>
+      <div class="career-item">
+        <h4>컨설팅</h4>
+        <p>McKinsey, BCG, 삼일 등 경영·IT 컨설팅</p>
+      </div>
+      <div class="career-item">
+        <h4>데이터 분석</h4>
+        <p>데이터 사이언티스트, AI 엔지니어</p>
+      </div>
+      <div class="career-item">
+        <h4>물류·SCM</h4>
+        <p>쿠팡, CJ대한통운, 글로벌 물류기업</p>
+      </div>
+      <div class="career-item">
+        <h4>금융·핀테크</h4>
+        <p>리스크 분석, 퀀트, 금융공학</p>
+      </div>
+      <div class="career-item">
+        <h4>IT·소프트웨어</h4>
+        <p>SI, ERP, MES 개발 및 운영</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>산업공학의 강점</h2>
+    <p>
+      산업공학은 특정 기술에 국한되지 않고 <strong>문제 해결 능력과 시스템적 사고</strong>를 기르는 학문입니다.
+      수학·통계·컴퓨터·경영 등 다양한 학문을 융합하기 때문에 어느 산업에서도 적응력이 뛰어납니다.
+    </p>
+    <p>
+      특히 4차 산업혁명 시대에 스마트 제조, 데이터 기반 의사결정, 디지털 전환(DX) 분야에서
+      산업공학 전공자의 수요가 빠르게 증가하고 있습니다.
+    </p>
+  </div>
+
+</div>
+
+<footer>
+  <p>산업공학과 개요 페이지 &copy; 2026 | Industrial &amp; Systems Engineering</p>
+</footer>
+
+</body>
+</html>
