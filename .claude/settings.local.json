@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Copy-Item *)",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\dong7\\\\dongwork\\\\web\\\\webstorage\" -Recurse -File | Select-Object @{N='Path';E={$_.FullName.Replace\\('C:\\\\Users\\\\dong7\\\\dongwork\\\\web\\\\webstorage',''\\)}} | Format-Table -AutoSize)",
+      "PowerShell($py = Get-Command python -ErrorAction SilentlyContinue; if\\($py\\){ \"python: $\\($py.Source\\)\" } else { \"no python\" }; $py3 = Get-Command py -ErrorAction SilentlyContinue; if\\($py3\\){ \"py: $\\($py3.Source\\)\" } else { \"no py launcher\" })",
+      "PowerShell(python -c \"import pypdf; print\\('pypdf ok'\\)\" 2>$null; python -c \"import PyPDF2; print\\('PyPDF2 ok'\\)\" 2>$null; python -c \"import pdfplumber; print\\('pdfplumber ok'\\)\" 2>$null; python -c \"import fitz; print\\('pymupdf ok'\\)\" 2>$null; \"done\")",
+      "PowerShell(python -c \"import fitz; d=fitz.open\\(r'C:\\\\Users\\\\dong7\\\\dongwork\\\\web\\\\WP\\(Lab\\)_v2026_W09_WebStorage\\(FileTransfer\\).pdf'\\); print\\('PAGES:',d.page_count\\); [print\\(f'\\\\n===== PAGE {i+1} =====\\\\n'+d[i].get_text\\(\\)\\) for i in range\\(d.page_count\\)]\")",
+      "PowerShell(python -c \"import fitz; d=fitz.open\\(r'C:\\\\Users\\\\dong7\\\\dongwork\\\\web\\\\WP\\(Lab\\)_v2026_W09_WebStorage\\(FileTransfer\\).pdf'\\); open\\(r'C:\\\\Users\\\\dong7\\\\dongwork\\\\web\\\\pdf_text.txt','w',encoding='utf-8'\\).write\\('\\\\n'.join\\(f'===== PAGE {i+1} =====\\\\n'+d[i].get_text\\(\\) for i in range\\(d.page_count\\)\\)\\)\"; \"extracted\")"
+    ]
+  }
+}

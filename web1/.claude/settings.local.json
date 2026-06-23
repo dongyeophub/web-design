@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker --version)",
+      "Bash(echo \"---exit: $?\")",
+      "Bash(docker start *)",
+      "Bash(netstat -ano)",
+      "Bash(findstr :3306)",
+      "Bash(findstr :3308)",
+      "PowerShell(Get-Process *)",
+      "PowerShell(try { Set-Service -Name MySQL80 -StartupType Manual -ErrorAction Stop; Stop-Service -Name MySQL80 -Force -ErrorAction Stop; \"OK: MySQL80 stopped and set to Manual\" } catch { \"FAILED: \" + $_.Exception.Message })",
+      "PowerShell($s = Get-Service -Name MySQL80; \"MySQL80: $\\($s.Status\\) / StartType=$\\($s.StartType\\)\"; \"3306 listeners:\"; \\(Get-NetTCPConnection -LocalPort 3306 -State Listen -ErrorAction SilentlyContinue | Measure-Object\\).Count)",
+      "Bash(docker exec *)",
+      "PowerShell(Get-ChildItem -Path C:\\\\Users\\\\dong7 -Directory -Force -ErrorAction SilentlyContinue | Where-Object { $_.Name -match 'Idea|eclipse|workspace|IDE|Studio|vscode|\\\\.idea' } | Select-Object FullName)",
+      "PowerShell(Get-ChildItem -Path C:\\\\Users\\\\dong7\\\\IDE -Recurse -Directory -Force -Depth 2 -ErrorAction SilentlyContinue | Where-Object { $_.Name -match 'web|storage' } | Select-Object FullName)",
+      "Bash(sort -k6,7)",
+      "Bash(echo \"exit:$?\")",
+      "Bash(curl -s -i --data \"email=admin@webstorage.com&password=Security1st!\" \"http://localhost:8080/webstorage/login.go\")",
+      "Bash(curl -s -o /dev/null -w '%{http_code}\\\\n' --data 'email=admin@webstorage.com&password=Wrongpass1!' http://localhost:8080/webstorage/login.go)",
+      "Bash(curl -s -o /dev/null -w '%{http_code}\\\\n' --data 'email=guest@webstorage.com&password=Security2nd!' http://localhost:8080/webstorage/login.go)",
+      "Bash(curl -s -o /dev/null -w '%{http_code}\\\\n' --data 'email=nobody@webstorage.com&password=Whatever1!' http://localhost:8080/webstorage/login.go)",
+      "Bash(curl -s -o /dev/null -w '%{http_code}\\\\n' --data 'email=admin@webstorage.com&password=123' http://localhost:8080/webstorage/login.go)",
+      "Bash(curl -s -o /dev/null -w '%{http_code}\\\\n' --data 'email=notanemail&password=Whatever1!' http://localhost:8080/webstorage/login.go)",
+      "Bash(curl -s --data \"email=admin@webstorage.com&password=Wrongpass1!\" \"http://localhost:8080/webstorage/login.go\")",
+      "Bash(unzip -p \"서버종료,재시작 구현.docx\" word/document.xml)",
+      "Bash(sed 's/<[^>]*>//g')",
+      "Read(//c/Users/dong7/**)",
+      "Bash(python -c \"import docx; print\\('python-docx OK'\\)\")",
+      "Bash(cat)",
+      "Bash(python /tmp/make_report.py)"
+    ]
+  }
+}

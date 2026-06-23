@@ -1,0 +1,81 @@
+/* 기본 배경 및 폰트 설정 */
+html {
+   height: 100%;
+   margin: 0;
+   padding: 0;
+   overflow: hidden; /* 전체 페이지 스크롤 방지 */
+}
+
+body {
+   font-family: Arial, sans-serif;
+   background-color: #f1f1f1;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   height: 100vh;
+}
+
+h1 {
+   color: #333;
+   margin-bottom: 30px;
+}
+
+h2 {
+   text-align: center;
+   color: #333;
+   border-bottom: 2px solid #ddd;
+   padding-bottom: 10px;
+}
+
+h3 {
+   margin-top: 0; 
+   color: #1890ff; 
+   border-bottom: 2px solid #1890ff; 
+   padding-bottom: 10px;
+}
+
+fieldset {
+   border: 1px solid #ddd;
+   border-radius: 4px;
+   background-color: white;
+   padding: 15px;
+   margin-bottom: 20px;
+}
+
+legend {
+   font-weight: bold;
+   padding: 0 10px;
+}
+
+label {
+   display: block;
+   margin-bottom: 5px;
+   font-size: 14px;
+   font-weight: bold;
+}
+
+input[type='email'], input[type='text'], input[type='date'], 
+      input[type='password'], input[type='datetime-local'], input[type='radio'] {
+   width: 100%;
+   padding: 8px;
+   margin-bottom: 15px;
+   border: 1px solid #ddd;
+   border-radius: 4px;
+   box-sizing: border-box;
+}
+
+input:focus {
+   outline: none;
+   border-color: #1890ff;
+   background-color: #e6f7ff;
+}
+
+input:invalid:required {
+   background-color: #fff1f0;
+}
+
+/* 툴팁 커서 모양 강화 */
+span[title] {
+   cursor: help;
+   border-bottom: 1px dotted #ccc; /* 도움말이 있음을 암시 */
+}
